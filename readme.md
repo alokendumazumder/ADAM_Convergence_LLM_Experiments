@@ -9,7 +9,9 @@ Alokendu Mazumder¹, Rishabh Sabharwal², Manan Tayal¹, Bhartendu Kumar³, Arna
 ³ Microsoft Research India  
 ⁴ Department of Computer Science and Engineering, National Institute of Technology (NIT), Raipur  
 
-📄 **Paper:** [On Convergence of Adam with Data-Dependent Stepsize (arXiv:2309.08339)](https://arxiv.org/abs/2309.08339)
+📄 **Paper:** [On Convergence of Adam with Data-Dependent Stepsize (arXiv:2309.08339)](https://arxiv.org/abs/2309.08339).
+
+This repository contains additional experiments on LLMs, which will be reported in the next version of the above paper.
 
 ---
 
