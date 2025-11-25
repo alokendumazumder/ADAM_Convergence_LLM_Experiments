@@ -1,8 +1,15 @@
-# LLM-AdamDDS-Convergence
+# 🧠 On Convergence of Adam with Data-Dependent Stepsize (Extra Experiments on LLMs)
 
-## Problem Statement
+**Authors:**  
+Alokendu Mazumder¹, Rishabh Sabharwal², Manan Tayal¹, Bhartendu Kumar³, Arnab Roy¹, Chirag Garg⁴, Punit Rathore¹  
 
-Modern large language models (LLMs) rely on adaptive optimizers such as Adam for effective fine-tuning, where the choice of stepsize (learning rate) plays a critical role in both convergence speed and final performance. Traditional stepsize schedulers (linear, exponential decay, etc.) often require costly manual tuning and may lead to instability or suboptimal results, particularly in non-convex landscapes encountered in deep learning. **"On Convergence of Adam with Data Dependent Stepsize"** presents a theoretically grounded constant stepsize scheme that adapts to the dynamics of the data and model, aiming to reduce the need for exhaustive hyperparameter search and mitigate issues due to rapidly decaying rates. This repository implements the proposed stepsize technique in the context of LLM fine-tuning, benchmarks it against conventional and adaptive optimizers, and reports empirical results on both classification and question answering tasks.
+**Affiliations:**  
+¹ Robert Bosch Center for Cyber Physical Systems, Indian Institute of Science (IISc), Bengaluru  
+² The University of Edinburgh  
+³ Microsoft Research India  
+⁴ Department of Computer Science and Engineering, National Institute of Technology (NIT), Raipur  
+
+📄 **Paper:** [On Convergence of Adam with Data-Dependent Stepsize (arXiv:2309.08339)](https://arxiv.org/abs/2309.08339)
 
 ---
 
