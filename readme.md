@@ -8,6 +8,8 @@ Modern large language models (LLMs) rely on adaptive optimizers such as Adam for
 
 ## LLM Finetuning: Models, Datasets, and Experiment Design
 
+Code credits: The author Arnab Roy has extensively contributed to this codebase. 
+
 - **Models Evaluated:**  
   - LLaMA-3.2-3B-Instruct  
   - Qwen-3-4B-Instruct
